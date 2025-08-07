@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <!-- Main Wrapper Start -->
+  <div>
+    
+    <!-- Top Info Bar -->
+    <div class="flex items-center space-x-2 text-sm px-4 py-2">
+      <p>Invoices</p>
+      <p>View</p>
+      <p>10023</p>
+    </div>
+
+    <!-- Action Buttons Row -->
+    <div class="flex justify-between bg-gray-50 border rounded">
+      <div class="flex items-center space-x-6 px-2 py-2 ml-4 border-gray-600">
+        <button class="bg-gray-200 text-gray-600 rounded-full px-4 py-0.5">General</button>
+        <button class="bg-gray-50 text-gray-600 rounded-full px-4 py-0.5">In Progress</button>
+      </div>
+      <div class="space-x-4 pr-4 pt-2">
+        <button class="bg-gray-200 text-gray-600 rounded-md px-4 py-0.5">Share</button>
+        <button class="bg-green-300 text-green-600 rounded-md px-4 py-0.5">Send</button>
+      </div>
+    </div>
+
+    <!-- Grid Layout -->
+    <div class="grid grid-cols-3 gap-2">
+      
+      <!-- LEFT SIDE - Invoice Details -->
+      <div class="col-span-2 bg-white rounded-lg shadow p-6 m-2">
+        
+        <!-- Header -->
+        <div class="bg-black text-white p-6 rounded-md flex justify-between items-start">
+          <div>
+            <div class="flex items-center gap-2 text-xl font-bold">
+              <div class="bg-green-500 w-6 h-6 rounded-md flex items-center justify-center">⚡</div>
+              Boltify
+            </div>
+            <p class="text-sm mt-2 leading-5">
+              789 Market St, San Francisco,<br />
+              CA 94103, USA<br />
+              +1 415-555-1234
+            </p>
+          </div>
+          <div class="text-sm text-right mt-4">
+            <p>Invoice #123123</p>
+            <p>Order #123123</p>
+            <p>Date: 5 Aug, 2025</p>
+          </div>
+        </div>
+
+        <!-- Billing Info -->
+        <div class="grid grid-cols-2 gap-4">
+          <div class="bg-white p-6">
+            <div class="font-bold text-xl">Invoice To:</div>
+            <div class="text-sm">
+              <p>
+                Acme Corporation<br />
+                123 Business Rd, New York, NY 10001, USA<br />
+                billing@acme.com<br />
+                +1 212-555-0198<br />
+                TAX-567-89-1011
+              </p>
+            </div>
+          </div>
+          <div class="bg-white p-6">
+            <div class="font-bold text-xl">Ship To:</div>
+            <div class="text-sm">
+              <p>
+                Acme Corporation<br />
+                123 Business Rd, New York, NY 10001, USA<br />
+                shipping@acme.com<br />
+                +1 212-555-0198
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Table -->
+        <table class="w-full mb-6 text-sm text-left">
+          <thead>
+            <tr class="bg-gray-200">
+              <th class="p-2">Item</th>
+              <th class="p-2">Cost</th>
+              <th class="p-2">Qty</th>
+              <th class="p-2">Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b">
+              <td class="p-2">Website Design</td>
+              <td class="p-2">$1,200.00</td>
+              <td class="p-2">1</td>
+              <td class="p-2">$1,200.00</td>
+            </tr>
+            <tr class="border-b bg-gray-100">
+              <td class="p-2">Monthly Hosting(May)</td>
+              <td class="p-2">$100.00</td>
+              <td class="p-2">12</td>
+              <td class="p-2">$100.00</td>
+            </tr>
+            <tr>
+              <td class="p-2">Domain Registration(1 year)</td>
+              <td class="p-2">$36.00</td>
+              <td class="p-2">1</td>
+              <td class="p-2">$36.00</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- Footer -->
+        <hr>
+        <div class="grid grid-cols-2 mt-2">
+        <!-- Left Side - Salesperson -->
+  <div class="text-sm">
+    <span>Salesperson:</span>
+    <span class="font-semibold ml-1">John Doe</span>
+  </div>
+
+  <!-- Right Side - Totals -->
+  <div class="text-sm space-y-1">
+    <div class="flex justify-between">
+      <span>Subtotal</span>
+      <span class="font-semibold">$2,436.00</span>
+    </div>
+    <div class="flex justify-between">
+      <span>Discount</span>
+      <span class="text-red-600 font-semibold">-$200.00</span>
+    </div>
+    <div class="flex justify-between">
+      <span>TAX (20%)</span>
+      <span class="text-gray-600 font-semibold">$447.20</span>
+    </div>
+    <hr class="my-2 border-t" />
+    <div class="flex justify-between text-base font-bold">
+      <span>Total</span>
+      <span>$2,683.20</span>
+    </div>
+  </div>
+</div>      
+        </div>
+        <!-- right side of the page -->
+        <!-- RIGHT SIDE -->
+<div class="bg-white rounded-lg shadow p-6 m-2">
+  <!-- Download / Print / Edit Buttons -->
+<div>
+                <button class="bg-blue-300 w-full rounded-md text-blue-600 mb-2 ">Download</button>
+               </div>
+               <div class="flex w-full space-x-2">
+                <button class="bg-gray-200 rounded-md px-24">Share</button>
+                <button class="bg-gray-200 rounded-md px-24">Edit</button>
+               </div>
+  <!-- Project Info -->
+  <div>
+    <div class="flex items-center gap-2 text-lg font-semibold mb-1">
+      <div class="bg-green-500 w-5 h-5 rounded flex items-center justify-center text-white text-xs">⚡</div>
+      Boltify
+    </div>
+    <p class="text-xs text-gray-500 mb-4">React Tailwind CSS Admin & Starter Template</p>
+
+    <!-- Task Status -->
+    <div class="grid grid-cols-3 text-center text-sm mb-4">
+      <div>
+        <p class="font-semibold">23</p>
+        <p class="text-gray-500">Tasks</p>
+      </div>
+      <div>
+        <p class="font-semibold">11</p>
+        <p class="text-gray-500">In Progress</p>
+      </div>
+      <div>
+        <p class="font-semibold">12</p>
+        <p class="text-gray-500">Completed</p>
+      </div>
+    </div>
+
+    <!-- Other Details -->
+    <div class="text-sm text-gray-600 space-y-1 mb-4">
+      <p><span class="font-semibold text-black">Due Date:</span> 26 Aug, 2025</p>
+      <p><span class="font-semibold text-black">Category:</span> <span class="bg-gray-200 px-2 py-0.5 rounded text-xs">UI/UX</span></p>
+      <p><span class="font-semibold text-black">Assignee:</span> John Doe</p>
+      <p><span class="font-semibold text-black">Team:</span> 👤👤👤👤</p>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="mt-2">
+      <div class="flex justify-between text-xs text-gray-500 mb-1">
+        <span>2 Comments</span>
+        <span>5 Attachments</span>
+      </div>
+      <div class="w-full bg-gray-200 rounded-full h-2">
+        <div class="bg-blue-500 h-2 rounded-full" style="width: 42%"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      </div> <!-- End of Left Col-span-2 -->
+
+    </div> <!-- End of Grid -->
+
+  </div> <!-- End of Main Wrapper -->
+</body>
+</html>
